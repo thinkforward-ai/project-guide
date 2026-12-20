@@ -84,8 +84,10 @@ Use this format whenever proposals are recorded or presented:
 Always use a numbered list so proposals can be selected or referenced
 by number. Do not use tables.
 
-Whenever a choice is requested, show every proposal in full; never refer
-to proposals only by name, number, or summary.
+Whenever a choice is requested, show every proposal in full inside the
+choice prompt itself (its question or detail field), since text printed
+before it may not be visible; never refer to proposals only by name,
+number, or summary.
 
 ## Exit Gate
 
